@@ -1,84 +1,110 @@
- <div align="center">
-  <img src="https://cdn.mucrm.com.br/logo-grande.png" width="430" alt="MUCRM Framework" />
+<div align="center">
+  <img src="https://cdn.mucrm.com.br/logo-grande.png" width="430" alt="MUCRM — Maker Universe Core Runtime Module" />
+
+  <h1>André Junior de Souza</h1>
+
+  <h3>Fundador e CEO da MUCRM · Desenvolvedor de Software</h3>
+
+  <a href="https://mucrm.com.br">Site oficial</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/devkavod">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/andr%C3%A9-junior-528058301/">LinkedIn</a>
 </div>
-
-# André Junior de Souza
-
-### Desenvolvedor Full Stack · Criador do MUCRM Framework · Fundador da Devkavod
-
-Sou desenvolvedor de software, apaixonado por arquitetura de sistemas, engenharia de software e criação de ferramentas para desenvolvedores.
-
-Sou o criador do **[MUCRM Framework](https://mucrm.com.br)** e fundador da **[Devkavod](https://github.com/devkavod)**, uma iniciativa dedicada ao desenvolvimento de tecnologias, ferramentas e projetos Open Source.
-
-Meu trabalho é transformar ideias em soluções reais, construindo sistemas com arquitetura própria, código organizado e foco na experiência de desenvolvimento.
-
----
 
 ## Sobre mim
 
-- 🚀 Criador e mantenedor do **MUCRM Framework**.
-- 💻 Fundador da **Devkavod**.
-- 🧩 Entusiasta de arquitetura de software e programação orientada a objetos.
-- 🌎 Interessado em Open Source e no desenvolvimento de ferramentas para programadores.
-- 🔬 Sempre explorando tecnologias, experimentando ideias e construindo novos projetos.
+Desenvolvedor de software com experiência em PHP, JavaScript, arquitetura de sistemas e desenvolvimento de aplicações web.
 
----
+Minha atuação combina engenharia de software e visão de produto, participando diretamente da concepção, arquitetura e evolução das tecnologias da MUCRM.
 
-## Tecnologias e ferramentas
+## MUCRM
 
-### Backend e arquitetura
+### Maker Universe Core Runtime Module
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-<a href="https://mucrm.com.br"><img src="https://cdn.mucrm.com.br/icon.png" height="20" alt="MUCRM Framework"></a>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white)
+A **MUCRM** é uma empresa de tecnologia dedicada ao desenvolvimento e à evolução do **MUCRM Framework**, uma plataforma própria para a construção de aplicações web.
 
-### Frontend
+A MUCRM nasceu de uma proposta clara: oferecer uma experiência de desenvolvimento mais leve, direta e independente de complexidades desnecessárias.
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+Acreditamos que desenvolver aplicações não precisa significar carregar estruturas enormes, uma quantidade excessiva de dependências ou múltiplas tecnologias na camada de backend.
 
-### Ferramentas e infraestrutura
+Por isso, construímos uma tecnologia com arquitetura própria, foco em simplicidade e uma escolha bem definida para sua base: **PHP**.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+### Uma linguagem no backend. PHP.
 
----
+O backend do MUCRM Framework é construído **100% em PHP**. Do núcleo do framework à execução das aplicações, PHP é a única linguagem utilizada na camada de backend.
 
-## Projeto em destaque
+Essa é uma decisão arquitetural: manter uma base tecnológica consistente, sem exigir múltiplas linguagens ou runtimes adicionais para executar o backend.
 
-### MUCRM Framework
+Nosso objetivo é reduzir a dispersão tecnológica, manter as dependências sob controle e proporcionar uma experiência de desenvolvimento mais simples, previsível e produtiva.
 
-Um framework PHP independente, desenvolvido para oferecer uma base sólida e extensível para a criação de aplicações web.
+### Uma tecnologia. Diferentes possibilidades.
 
-O projeto nasceu da experiência prática com desenvolvimento de sistemas e evoluiu para um ecossistema Open Source, com pacotes próprios, ferramentas e uma comunidade de desenvolvedores.
+A escolha por um backend exclusivamente em PHP não limita a liberdade na construção das interfaces.
+
+O MUCRM Framework oferece diferentes abordagens para desenvolver aplicações, permitindo que cada projeto utilize a estrutura mais adequada às suas necessidades.
+
+**Templates próprios**
+
+Um sistema próprio de templates que permite construir interfaces utilizando diretamente os recursos do framework, sem depender obrigatoriamente de um frontend separado.
+
+**Vue.js com Inertia.js**
+
+Integração com Vue.js e Inertia.js para desenvolver aplicações modernas e interativas, mantendo o backend em PHP.
+
+**React com Inertia.js**
+
+Suporte ao React por meio do Inertia.js, oferecendo outra possibilidade para a construção de interfaces sem abandonar a arquitetura PHP do projeto.
+
+### A filosofia da MUCRM
+
+- **Leveza:** uma estrutura enxuta, sem complexidade desnecessária.
+- **Simplicidade:** arquitetura direta e organizada.
+- **PHP como fundamento:** uma única linguagem na camada de backend.
+- **Liberdade:** templates próprios, Vue.js ou React.
+- **Independência:** tecnologia e arquitetura próprias.
+- **Produtividade:** recursos para construir aplicações completas com menos atrito.
+
+## Tecnologias
+
+As principais tecnologias relacionadas ao ecossistema do MUCRM Framework:
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,vue,react,js" alt="PHP, Vue.js, React e JavaScript" />
+</p>
+
+| Tecnologia | Aplicação |
+|---|---|
+| PHP | Núcleo e backend |
+| Templates MUCRM | Construção de interfaces |
+| Vue.js | Desenvolvimento frontend |
+| React | Desenvolvimento frontend |
+| Inertia.js | Integração entre backend e frontend |
+
+## MUCRM Framework
+
+O MUCRM Framework é o principal produto tecnológico da MUCRM.
+
+Um framework PHP independente e Open Source, desenvolvido para oferecer uma base própria, organizada e extensível para a construção de aplicações web.
+
+Seu propósito é permitir que desenvolvedores construam projetos completos mantendo uma arquitetura consistente, com liberdade para escolher como desenvolver suas interfaces.
 
 **Conheça o projeto:**
 
 - 🌐 [Site oficial](https://mucrm.com.br)
 - 📚 [Documentação](https://mucrm.com.br/docs)
-- 💻 [GitHub](https://github.com/devkavod/mucrm-framework)
+- 💻 [Código-fonte no GitHub](https://github.com/devkavod/mucrm-framework)
 - 📦 [Packagist](https://packagist.org/packages/devkavod/mucrm-framework)
 
----
+## Contato e conexões
 
-## Vamos nos conectar?
+Para conhecer mais sobre a MUCRM, acompanhar os projetos ou entrar em contato:
 
-Estou sempre aberto a conhecer desenvolvedores, compartilhar experiências, trocar ideias e colaborar em projetos interessantes.
+- 🌐 [MUCRM](https://mucrm.com.br)
+- 💻 [GitHub](https://github.com/devkavod)
+- 💼 [LinkedIn](https://www.linkedin.com/in/andr%C3%A9-junior-528058301/)
+- ✉️ [E-mail](mailto:ajdesigneroficial@gmail.com)
 
-[![Website](https://img.shields.io/badge/Site_MUCRM-18181B?style=flat-square&logo=googlechrome&logoColor=white)](https://mucrm.com.br)
-[![GitHub](https://img.shields.io/badge/GitHub_Devkavod-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/devkavod)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9-junior-528058301/)
+**Menos complexidade. Mais desenvolvimento.**
 
----
-
-<div align="center">
-
-**Construindo ideias. Desenvolvendo tecnologias. Criando possibilidades.**
-
-</div>
+<sub>André Junior de Souza · Fundador e CEO da MUCRM</sub>
